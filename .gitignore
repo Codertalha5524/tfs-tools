@@ -1,0 +1,6 @@
+tfs-tools
+*.o
+*.a
+*.img
+*.tfs
+/tmp/
